@@ -1,0 +1,5 @@
+module github.com/camiloengineer/codex-ws-bridge-go
+
+go 1.26.4
+
+require github.com/gorilla/websocket v1.5.3
